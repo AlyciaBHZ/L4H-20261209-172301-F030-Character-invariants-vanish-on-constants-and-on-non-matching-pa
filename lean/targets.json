@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-172301-F030-Character-invariants-vanish-on-constants-and-on-non-matching-pa",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $m=2n$. For a nowhere-zero function $h:\\mathbb F_2^m\\to\\mathbb C$ and $v\\in\\mathbb F_2^m$, define $\\mathcal I_v(h)=\\prod_{x\\in\\mathbb F_2^m}h(x)^{(-1)^{v\\cdot x}}$. Here $v\\cdot x$ is the $\\mathbb F_2$ dot product, and the exponent $\\pm1$ is an integer, so exponent $-1$ means the multiplicative inverse. Let $v\\ne0$. Then (1) $\\mathcal I_v(c)=1$ for every constant $c\\ne0$. (2) If also $w\\ne0$ and $w\\ne v$, then $\\mathcal I_v(x\\mapsto g(w\\cdot x))=1$ for every nowhere-zero $g:\\mathbb F_2\\to\\mathbb C$.",
+          "title": "Character invariants vanish on constants and on non-matching parity factors",
+          "value": "These invariants are the tool for the exponential term of the CNOT lower bound. A parity label $v$ that is never placed on a rotated wire contributes $\\mathcal I_v=1$, whereas the hard diagonal has $\\mathcal I_v=-1$ for every nonzero even $v$. This forces every such label onto a rotated wire. The invariants are unaffected by phase wrapping.\n\nThe proof is elementary $\\mathbb F_2$ linear algebra. For $v\\ne0$, and $w\\notin\\{0,v\\}$ in part (2), one finds $u$ with $v\\cdot u=1$ and $w\\cdot u=0$. The map $x\\mapsto x+u$ pairs the points of $\\mathbb F_2^m$ without fixed points. Under it the factor $h(x)^{(-1)^{v\\cdot x}}$ meets the equal value $h(x+u)^{(-1)^{v\\cdot x+1}}$ with opposite exponent, so the product is $1$. The case $w=v$ is excluded, since that is exactly where the value $-1$ can occur."
+        },
+        "zh": {
+          "statement": "设 $m=2n$。对处处非零的函数 $h:\\mathbb F_2^m\\to\\mathbb C$ 与 $v\\in\\mathbb F_2^m$,定义 $\\mathcal I_v(h)=\\prod_{x\\in\\mathbb F_2^m}h(x)^{(-1)^{v\\cdot x}}$。其中 $v\\cdot x$ 为 $\\mathbb F_2$ 上的点积,指数 $\\pm1$ 取整数,指数 $-1$ 即取乘法逆。设 $v\\ne0$。则 (1) 对每个常数 $c\\ne0$,$\\mathcal I_v(c)=1$。(2) 若还有 $w\\ne0$ 且 $w\\ne v$,则对每个处处非零的 $g:\\mathbb F_2\\to\\mathbb C$,有 $\\mathcal I_v(x\\mapsto g(w\\cdot x))=1$。",
+          "title": "特征不变量在常数与不匹配的奇偶因子上取值为 1",
+          "value": "这些不变量是 CNOT 下界中指数项的工具。从未被放在旋转线上的奇偶标签 $v$ 贡献 $\\mathcal I_v=1$,而困难对角矩阵对每个非零偶数 $v$ 都有 $\\mathcal I_v=-1$,因此每个这样的标签都必须放在被旋转的线上。这些不变量不受相位缠绕的影响。\n\n证明是初等的 $\\mathbb F_2$ 线性代数。对 $v\\ne0$(在 (2) 中还有 $w\\notin\\{0,v\\}$),取 $u$ 使 $v\\cdot u=1$ 且 $w\\cdot u=0$。映射 $x\\mapsto x+u$ 把 $\\mathbb F_2^m$ 中的点无不动点地配成对。在此配对下,因子 $h(x)^{(-1)^{v\\cdot x}}$ 与取值相同、指数相反的因子 $h(x+u)^{(-1)^{v\\cdot x+1}}$ 配对,故乘积为 $1$。$w=v$ 的情形被排除,因为恰好在该情形下可能出现 $-1$。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 5675..5857 sha256 43a05d356c073f958d4dba0b78e2b54982c20db2a7db8c2d2d89a748ff50a153; quote_2: bytes 5369..5425 sha256 a7a55a37671cd8076e9d08921705b4073d527859b11428a3a3f9a455815a88ec",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23885960\", \"current_version\": 4, \"doi\": \"10.5281/zenodo.23885961\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 26901, \"sha256\": \"76b2a0c39560d94ce4fb33706f03cf4c151e935661119862df985e05bf29e7a1\", \"url\": \"/api/v1/collected-papers/huang-kosugi-nishi-matsushita-2024-reflection-diagonal-cnot-lower-bound/files/source?version=4\"}, \"work\": \"huang-kosugi-nishi-matsushita-2024-reflection-diagonal-cnot-lower-bound\"}",
+        "revision": "e1d9cd3b3c252e5e811b9fea8d7bbb72432f9cdf",
+        "sha256": "72e145be28986e20e627b5e5880c38ed78a44e8fd66b5a0e75dcd81017132f68"
+      },
+      "state": "preparing",
+      "target_digest": "86915f51374cb7b4033bf51e1dfa676c089c31e7d561f7bcc21f3985010fd2ea"
+    }
+  }
 }
