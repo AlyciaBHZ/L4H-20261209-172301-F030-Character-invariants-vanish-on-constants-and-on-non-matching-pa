@@ -8,7 +8,7 @@ Put `G x = h x` when `v ⬝ᵥ x = 0` and `G x = 1` otherwise. Then every factor
 `h x ^ (±1)` of the character invariant equals `G x / G (x + u)`. Translation by
 `u` permutes `𝔽₂^m`, so the product is `(∏ G) / (∏ G) = 1`.
 
-For a constant function take `u = e_i` with `v i = 1`. For `h x = g (w ⬝ᵥ x)` with
+For `h = fun _ => c` take `u = e_i` with `v i = 1`. For `h x = g (w ⬝ᵥ x)` with
 `w ≠ 0` and `w ≠ v`, take `u = e_k` when `v k = 1` and `w k = 0` for some `k`.
 Otherwise the support of `v` lies in the support of `w`; pick `i` with
 `v i = w i = 1` and `j` with `v j = 0`, `w j = 1`, and take `u = e_i + e_j`.
